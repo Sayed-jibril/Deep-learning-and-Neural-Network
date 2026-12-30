@@ -20,7 +20,7 @@ A structured progression implementing neural networks from mathematical first pr
 ### Learning & Architecture Pipeline
 
 <div align="center">
-  <img src="./assets/architecture.svg" alt="Deep Neural Network Pipeline" width="100%" />
+  <img src="./assets/architecture.svg?v=2" alt="Deep Neural Network Pipeline" width="100%" />
 </div>
 
 ---
